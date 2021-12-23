@@ -9,11 +9,11 @@
 Factory Method / Singleton / Prototype / Builder / Abstract Factory / Chaining[lombok]
 
 [구조 패턴]
-자료구조나 interface 등 구조 설계 시 활용되는 패턴
-큰 규모의 시스템에서 복잡한 구조 개발을 쉽게 만들어주고, 유지보수가 쉬워진다.
-Adapter / Composite / Bridge / Decorator / Facade / Flyweight / Proxy
+- 자료구조나 interface 등 구조 설계 시 활용되는 패턴
+- 큰 규모의 시스템에서 복잡한 구조 개발을 쉽게 만들어주고, 유지보수가 쉬워진다.
+- Adapter / Composite / Bridge / Decorator / Facade / Flyweight / Proxy
 
 [행위 패턴]
-반복적으로 사용되는 객체들의 상호작용을 패턴화
-행위 관련 패턴으로 독립적으로 일을 처리하고자 할 때 사용
-Template Method / Interpreter / Iterator / Observer / Strategy / Visitor / Chain of responsibility / Command / Mediator / State / Memento
+- 반복적으로 사용되는 객체들의 상호작용을 패턴화
+- 행위 관련 패턴으로 독립적으로 일을 처리하고자 할 때 사용
+- Template Method / Interpreter / Iterator / Observer / Strategy / Visitor / Chain of responsibility / Command / Mediator / State / Memento
