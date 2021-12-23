@@ -6,7 +6,7 @@
 
 [생성 패턴]
 - 객체 생성과 관련한 패턴으로, 생성과 변경이 전체 시스템에 미치는 영향을 최소화하고 코드의 유연성을 높여준다.
-Factory Method / Singleton / Prototype / Builder / Abstract Factory / Chaining[lombok]
+- Factory Method / Singleton / Prototype / Builder / Abstract Factory / Chaining[lombok]
 
 [구조 패턴]
 - 자료구조나 interface 등 구조 설계 시 활용되는 패턴
